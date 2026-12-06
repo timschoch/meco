@@ -1,5 +1,4 @@
 {
-  "tier": "sandbox",
   "bundles": [
     "workflow",
     "tech-typescript",
@@ -13,5 +12,10 @@
   "skills": [
     "neon-postgres-branches",
     "resolving-merge-conflicts"
+  ],
+  "autoMerge": [
+    "timschoch",
+    "admin-laicadev",
+    "Habits-Family"
   ]
 }
